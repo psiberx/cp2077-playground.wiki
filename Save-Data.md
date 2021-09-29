@@ -7,8 +7,8 @@ See [full example](#full-example).
 
 There are two sets of classes available in redscript that can define data in a save file:
 
-- Classes based on `ScriptableSystem`: Many game systems that you get using `ScriptableSystemsContainer` (eg. `PlayerDevelopmentSystem`)
-- Classes based on `PersistentState`: Contains persistent data related to game objects, conventionally have `PS` suffix (eg. `PlayerPupperPS`)
+- Classes based on `ScriptableSystem`: Many game systems that you get using `ScriptableSystemsContainer`
+- Classes based on `PersistentState`: Contains persistent data related to game objects, conventionally have `PS` suffix
 
 Any immediate field of such classes with the `persistent` modifier is written to the save file. 
 This also includes any `persistent` fields found in the object tree when the immediate field holds a class or a struct.
