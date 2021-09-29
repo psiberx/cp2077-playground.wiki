@@ -1,5 +1,3 @@
-# Save Data 
-
 **TL;DR:** 
 You can add custom data to a save file, including custom classes, 
 without breaking the save file when you uninstall the mod. 
