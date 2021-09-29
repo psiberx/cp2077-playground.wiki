@@ -17,7 +17,7 @@ This also includes any `persistent` fields found in the object tree when the imm
 
 The current redscript compiler must be updated to allow the `persistent` modifiers on new fields. 
 
-Big part of persistent data is based on structs, but we can't add fields to structs yet.
+Big part of persistent data is based on structs, but we can't add fields to existing structs yet.
 
 ## Adding custom data
 
