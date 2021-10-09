@@ -92,10 +92,11 @@ In other cases the excessive data is discarded on load and will not be added to 
 
 #### Save editors
 
-Existing save editors can't handle custom classes and/or fields.
+Existing save editors can't handle custom classes and/or fields added by mods.
 
 ### Final recommendations
 
 1. Do not add immediate `persistent` fields to descendands of the `PersistentState`.
 2. Always check if the save file created with your mod installed successfully loads without your mod.
-3. 
+3. Notify users that save file cannot be edited. 
+  * Creating a new save file without the mod installed will strip all custom data from the save file. 
