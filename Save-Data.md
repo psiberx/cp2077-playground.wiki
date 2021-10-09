@@ -66,6 +66,8 @@ Persist: 4 / 0
 
 ### Known issues
 
+#### Game objects state
+
 The `PersistentState` classes are deserialized differently, resulting in a crash when excessive data is found in the save file. 
 
 If you add the following code to scripts, create a save file, and then remove that code from scripts, 
@@ -88,8 +90,12 @@ If you want to add persistent data to a game object, you should look for nested 
 
 In other cases the excessive data is discarded on load and will not be added to the next save file.
 
+#### Save editors
+
+Existing save editors can't handle custom classes and/or fields.
+
 ### Final recommendations
 
 1. Do not add immediate `persistent` fields to descendands of the `PersistentState`.
-2. Always check if the save file created with your mod installed successfully loads without your mod. 
-
+2. Always check if the save file created with your mod installed successfully loads without your mod.
+3. 
