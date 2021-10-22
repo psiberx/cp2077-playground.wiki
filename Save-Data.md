@@ -13,7 +13,7 @@ There are two sets of classes available in redscript that can define data in a s
 Any immediate field of such classes with the `persistent` modifier is written to the save file. 
 This also includes any `persistent` fields found in the object tree when the immediate field holds a class or a struct.
 
-## Tool support
+## Compiler support
 
 The current redscript compiler must be updated to allow the `persistent` modifiers on new fields. 
 
@@ -46,12 +46,11 @@ private final func Initialize() -> Void {
     this.m_mySaveData = new MySaveData();
     this.m_mySaveData.counter = 1;
     this.m_mySaveData.temp = 777;
-  }
-  else {
+  } else {
     this.m_mySaveData.counter += 1;
   }
 
-  Log("Persist: " + ToString(this.m_mySaveData.counter) + " / " + ToString(this.m_mySaveData.temp));
+  LogChannel(n"DEBUG", "Persist: " + ToString(this.m_mySaveData.counter) + " / " + ToString(this.m_mySaveData.temp));
 }
 ```
 
@@ -90,13 +89,15 @@ If you want to add persistent data to a game object, you should look for nested 
 
 In other cases the excessive data is discarded on load and will not be added to the next save file.
 
-#### Save editors
+#### Save editing
 
-Existing save editors can't handle custom classes and/or fields added by mods.
+Current save editors can't handle custom classes and/or fields added by mods.
+To support custom data, save editors can be updated to load custom metadata files 
+created by mod authors and supplied with the mod.
 
 ### Final recommendations
 
 1. Do not add immediate `persistent` fields to descendands of the `PersistentState`.
 2. Always check if the save file created with your mod installed successfully loads without your mod.
-3. Notify users that save file cannot be edited.  
+3. Notify users that save file cannot be edited until custom save data support is implemented in save editors.  
    * Creating a new save file without the mod installed will strip all custom data from the save file and make it editable again.
