@@ -122,8 +122,10 @@ public class LocalizationSystem extends ScriptableSystem {
   public func GetSubtitleLanguage() -> CName
   public func GetVoiceLanguage() -> CName
   public func GetPlayerGender() -> PlayerGender
+
   public func GetText(key: String) -> String
   public func GetSubtitle(key: String) -> String
+
   public static func GetInstance(game: GameInstance) -> ref<LocalizationSystem>
 }
 ```
@@ -144,7 +146,8 @@ public class LocalizationProvider extends ModLocalizationProvider {
 
 public class LocalizationPackage extends ModLocalizationPackage {
   protected func DefineTexts() -> Void {
-    // ...
+    this.Text("MyMod-Title", "最佳模组");
+    this.Text("MyMod-Action-Use", "做吧");
   }
 }
 ```
@@ -153,4 +156,5 @@ public class LocalizationPackage extends ModLocalizationPackage {
 
 One of the goals was to create a solution very close to native localization.
 If you want to switch to native localization, there is a Cyber Engine Tweaks mod which 
-can export all your translations in json format suitable for converting with WolvenKit.
+can export all translations from a specified provider in json format suitable 
+for converting with WolvenKit.
