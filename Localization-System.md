@@ -6,26 +6,17 @@ Localization System allows you to:
 
 You can have translations for all languages supported by the game:
 
-| Code    | Language |
-| :---    | :---     |
-| `pl-pl` | Polish |
-| `en-us` | English |
-| `es-es` | Spanish |
-| `fr-fr` | French |
-| `it-it` | Italian |
-| `de-de` | German |
-| `es-mx` | Latin American Spanish |
-| `kr-kr` | Korean |
-| `zh-cn` | Simplified Chinese |
-| `ru-ru` | Russian |
-| `pt-br` | Brazilian Portuguese |
-| `jp-jp` | Japanese |
-| `zh-tw` | Traditional Chinese |
-| `ar-ar` | Arabic |
-| `cz-cz` | Czech |
-| `hu-hu` | Hungarian |
-| `tr-tr` | Turkish |
-| `th-th` | Thai |
+| Code    | Language | Code    | Language |
+| :---    | :---     | :---    | :---     |
+| `pl-pl` | Polish | `ru-ru` | Russian |
+| `en-us` | English | `pt-br` | Brazilian Portuguese |
+| `es-es` | Spanish | `jp-jp` | Japanese |
+| `fr-fr` | French | `zh-tw` | Traditional Chinese |
+| `it-it` | Italian | `ar-ar` | Arabic |
+| `de-de` | German | `cz-cz` | Czech |
+| `es-mx` | Latin American Spanish | `hu-hu` | Hungarian |
+| `kr-kr` | Korean | `tr-tr` | Turkish |
+| `zh-cn` | Simplified Chinese | `th-th` | Thai |
 
 ## How To Use
 
