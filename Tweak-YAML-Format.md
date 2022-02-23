@@ -134,7 +134,7 @@ Items.My_Glasses_01:
   appearanceName: my_item_mod_001_
 ```
 
-Undefined properties will have values.
+Undefined properties will have default values.
 
 ### Clone existing record
 
