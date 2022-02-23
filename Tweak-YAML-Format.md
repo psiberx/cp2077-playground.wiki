@@ -60,6 +60,7 @@ When working with record properties the type is always known.
 Tweak.int: 123
 Tweak.float_1: 1.0
 Tweak.float_2: 123.0
+Tweak.bool: true
 Tweak.string: "Standard quoted string"
 ```
 
@@ -86,7 +87,7 @@ Tweak.lockey_2: LocKey("Secondary-Loc-Key")
 Tweak.lockey_3: LocKey(12345) # Primary key
 ```
 
-### Resourse
+### Resource
 
 ```yaml
 Tweak.resource_1: r"base\gameplay\resource.ext" # Can use single...
