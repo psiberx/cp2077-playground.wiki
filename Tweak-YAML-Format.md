@@ -41,7 +41,7 @@ Tweak.newVectorEntry:
 ```
 
 But it's not necessary in most cases as every type has it's own distinctive syntax.
-For example, if you define an object with thre propertis `X`, `Y` and `Z`, it will be recognized as `Vector3`:
+For example, if you define an object with three properties `X`, `Y` and `Z`, it will be recognized as `Vector3`:
 
 ```yaml
 Tweak.newVectorEntry: { X: 1, Y: 2, Z: 3 }
@@ -50,7 +50,7 @@ Tweak.newVectorEntry: { X: 1, Y: 2, Z: 3 }
 When you define the type explicitly, it's possible to use a simplified syntax for the value.
 Like in the first example with vector there's only one property `X` is defined.
 But if you omit the type, then you have to use a full syntax so the loader can infer the type.
-When working with record propertis the type is always known.
+When working with record properties the type is always known.
 
 ## Values
 
@@ -147,7 +147,7 @@ Items.My_Glasses_01:
 
 ### Update existing record
 
-When updating existing record ther is no need to specify the type.
+When updating existing record there is no need to specify the type.
 
 ```yaml
 Items.Glasses_01_basic_01:
