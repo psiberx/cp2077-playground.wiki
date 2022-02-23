@@ -33,6 +33,7 @@ PreventionSystem.vehicle_spawn_setup.vehicleDespawnDistance: 75.0
 Vehicle.vehicle_list.list:
   - !append Vehicle.v_standard2_archer_hella_police
   - !append Vehicle.v_standard2_villefort_cortes_police
+  - !append Vehicle.v_standard3_chevalier_emperor_police
 ```
 
 ## Type resolving
