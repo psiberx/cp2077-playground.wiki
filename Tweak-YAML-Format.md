@@ -27,6 +27,14 @@ PreventionSystem.setup.totalEntitiesLimit: 40
 PreventionSystem.vehicle_spawn_setup.vehicleDespawnDistance: 75.0
 ```
 
+### Make vehicles addable to player's garage
+
+```yaml
+Vehicle.vehicle_list.list:
+  - !append Vehicle.v_standard2_archer_hella_police
+  - !append Vehicle.v_standard2_villefort_cortes_police
+```
+
 ## Type resolving
 
 The loader auto resolves the type of the entry when it's possible.
