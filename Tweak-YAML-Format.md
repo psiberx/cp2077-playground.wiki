@@ -151,10 +151,10 @@ When updating existing record there is no need to specify the type.
 
 ```yaml
 Items.Glasses_01_basic_01:
-  entityName: my_item_mod_001
+  entityName: my_entity_override
 ```
 
-### Inline record
+### Inline records
 
 This will create additional `UIIcon` record and link it with `Clothing` record.
 
