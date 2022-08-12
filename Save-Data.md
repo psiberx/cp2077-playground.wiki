@@ -15,16 +15,15 @@ This also includes any `persistent` fields found in the object tree when the imm
 
 ## Compiler support
 
-The current redscript compiler must be updated to allow the `persistent` modifiers on new fields. 
+~The current redscript compiler must be updated to allow the `persistent` modifiers on new fields.~
 
-Big part of persistent data is based on structs, but we can't add fields to existing structs yet.
+~Big part of persistent data is based on structs, but we can't add fields to existing structs yet.~
+
+The current redscript compiler supports `persistent` modifiers.
 
 ## Adding custom data
 
 ### Full example
-
-The systems `GameSessionDataSystem` and `UIScriptableSystem` seem to be good points 
-to add general state data and UI state data respectively.
 
 The following example initializes the data if it's not present in the save file, 
 and then increments the counter on each load. 
